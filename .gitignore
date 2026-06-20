@@ -1,0 +1,12 @@
+**/world/
+**/world_nether/
+**/world_the_end/
+**/logs/
+*.log
+**/cache/
+.DS_Store
+*.zip
+*.tar.gz
+*.pid
+session.lock
+usercache.json
